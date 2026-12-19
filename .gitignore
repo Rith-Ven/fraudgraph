@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing cache
+.pytest_cache/
+.coverage
+
+# Environment variables
+.env
+
+# Generated datasets and model weights
+data/raw/
+data/processed/
+artifacts/
+*.pt
+*.pth
+
+# Local databases
+*.db
+*.sqlite3
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
