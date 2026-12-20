@@ -9,6 +9,20 @@ data processing, RESTful APIs, persistent storage, and
 interactive network visualization into an end-to-end
 financial technology application.
 
+## Dashboard
+
+### Risk Overview
+
+![Risk Overview](docs/screenshots/risk_overview.png)
+
+### Transaction Explorer
+
+![Transaction Explorer](docs/screenshots/transaction_explorer.png)
+
+### Network Investigation
+
+![Network Investigation](docs/screenshots/network_investigation.png)
+
 ## Features
 
 - Two-layer Graph Convolutional Network (GCN)
